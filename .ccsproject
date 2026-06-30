@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVersion value="8.0.0"/>
+	<deviceVariant value="MSP430G2553"/>
+	<deviceFamily value="MSP430"/>
+	<deviceEndianness value="little"/>
+	<codegenToolVersion value="18.1.1.LTS"/>
+	<isElfFormat value="true"/>
+	<connection value="common/targetdb/connections/TIMSP430-USB.xml"/>
+	<linkerCommandFile value="lnk_msp430g2553.cmd"/>
+	<rts value="libc.a"/>
+	<createSlaveProjects value=""/>
+	<templateProperties value="id=com.ti.common.project.core.emptyProjectWithMainTemplate_msp430,"/>
+	<filesToOpen value="main.c,"/>
+	<isTargetManual value="false"/>
+	<activeTargetConfiguration value="targetConfigs/MSP430G2553.ccxml"/>
+	<origin value="C:/Users/parip/OneDrive/Desktop/WISH/project/EmbSysDesign_NPTEL_Course-master/Software/Examples_Msp430G2553_LunchBox/Exp03_LunchBox_HelloBlink"/>
+</projectOptions>
